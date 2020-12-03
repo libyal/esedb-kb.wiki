@@ -12,7 +12,8 @@ This project is a continuation of the libesedb application database specific doc
 
 ### Dependencies
 
+* [pyesedb](https://github.com/libyal/libesedb/); Python-bindings to access the Extensible Storage Engine (ESE) Database File (EDB)
+
 ### Also see
 
-* [libesedb](https://github.com/libyal/libesedb); library and tooling to access the Extensible Storage Engine (ESE) Database File (EDB) format.
-
+* [libesedb](https://github.com/libyal/libesedb); library and tooling to access the Extensible Storage Engine (ESE) Database File (EDB) format
