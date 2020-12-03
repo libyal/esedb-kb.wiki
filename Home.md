@@ -1,6 +1,6 @@
 Project dedicated to various Extensible Storage Engine (ESE) Database File resources initially intended for forensics analysis.
 
-This project is a continuation of the libesedb application database specific documentation.
+This project is a continuation of the libesedb application specific databases documentation.
 
 **Note that this a continuous work in progress**
 
