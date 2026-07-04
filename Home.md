@@ -8,7 +8,7 @@ This project is a continuation of the libesedb application specific databases do
 
 [Github Actions](https://github.com/libyal/esedb-kb/actions) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | ---
-![test_docker](https://github.com/libyal/esedb-kb/workflows/test_docker/badge.svg) | [![codecov](https://codecov.io/gh/libyal/esedb-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/esedb-kb) | [![PyPI version](https://badge.fury.io/py/esedbrc.svg)](https://badge.fury.io/py/esedbrc)
+![test_tox](https://github.com/libyal/esedb-kb/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/libyal/esedb-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/esedb-kb) | [![PyPI version](https://badge.fury.io/py/esedbrc.svg)](https://badge.fury.io/py/esedbrc)
 
 ### Dependencies
 
