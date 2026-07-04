@@ -1,4 +1,4 @@
-Project dedicated to various Extensible Storage Engine (ESE) Database File resources initially intended for forensics analysis.
+esedb-kb is a project to build a Extensible Storage Engine (ESE) Database File Knowledge Base.
 
 This project is a continuation of the libesedb application specific databases documentation.
 
